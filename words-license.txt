@@ -1,0 +1,4 @@
+Hermit Dave, FrequencyWords, OpenSubtitles 2018
+https://github.com/hermitdave/FrequencyWords/tree/master/content/2018
+ru/ru_50k.txt and en/en_50k.txt. Removed counts, duplicates and entries outside 4–8 lowercase letters, retained first 16384 per language. Original and adapted lists licensed under CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
